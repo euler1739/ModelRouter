@@ -1,0 +1,84 @@
+models:
+  - id: "openai/gpt-4o"
+    provider: "openai"
+    provider_model_id: "gpt-4o"
+    display_name: "GPT-4o"
+    context_window: 128000
+    max_output_tokens: 16384
+    input_price_per_mtok: 2.50
+    output_price_per_mtok: 10.00
+    quality_score: 88
+    latency_tier: "medium"
+    supports_streaming: true
+    supports_system_prompt: true
+    active: true
+
+  - id: "openai/gpt-4o-mini"
+    provider: "openai"
+    provider_model_id: "gpt-4o-mini"
+    display_name: "GPT-4o Mini"
+    context_window: 128000
+    max_output_tokens: 16384
+    input_price_per_mtok: 0.15
+    output_price_per_mtok: 0.60
+    quality_score: 72
+    latency_tier: "fast"
+    supports_streaming: true
+    supports_system_prompt: true
+    active: true
+
+  - id: "anthropic/claude-sonnet-4-20250514"
+    provider: "anthropic"
+    provider_model_id: "claude-sonnet-4-20250514"
+    display_name: "Claude Sonnet 4"
+    context_window: 200000
+    max_output_tokens: 8192
+    input_price_per_mtok: 3.00
+    output_price_per_mtok: 15.00
+    quality_score: 90
+    latency_tier: "medium"
+    supports_streaming: true
+    supports_system_prompt: true
+    active: true
+
+  - id: "anthropic/claude-haiku-3.5"
+    provider: "anthropic"
+    provider_model_id: "claude-3-5-haiku-latest"
+    display_name: "Claude 3.5 Haiku"
+    context_window: 200000
+    max_output_tokens: 8192
+    input_price_per_mtok: 0.80
+    output_price_per_mtok: 4.00
+    quality_score: 75
+    latency_tier: "fast"
+    supports_streaming: true
+    supports_system_prompt: true
+    active: true
+
+  - id: "google/gemini-2.0-flash"
+    provider: "google"
+    provider_model_id: "gemini-2.0-flash"
+    display_name: "Gemini 2.0 Flash"
+    context_window: 1048576
+    max_output_tokens: 8192
+    input_price_per_mtok: 0.10
+    output_price_per_mtok: 0.40
+    quality_score: 74
+    latency_tier: "fast"
+    supports_streaming: true
+    supports_system_prompt: true
+    active: true
+
+  - id: "google/gemini-2.5-pro"
+    provider: "google"
+    provider_model_id: "gemini-2.5-pro"
+    display_name: "Gemini 2.5 Pro"
+    context_window: 1048576
+    max_output_tokens: 65536
+    input_price_per_mtok: 1.25
+    output_price_per_mtok: 10.00
+    quality_score: 89
+    latency_tier: "medium"
+    supports_streaming: true
+    supports_system_prompt: true
+    active: true
